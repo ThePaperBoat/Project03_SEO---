@@ -1,0 +1,24 @@
+{
+  "name": "seo-writer-cli",
+  "version": "1.0.0",
+  "description": "SEO 최적화된 블로그 콘텐츠 구조 자동 생성 CLI 도구",
+  "main": "index.js",
+  "bin": {
+    "seo-writer": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "openai": "^4.20.0",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": [
+    "seo",
+    "blog",
+    "content",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT"
+}
